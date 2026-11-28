@@ -1,0 +1,3301 @@
+{
+  "masters": [
+    {
+      "id": "m-bali-listrik-office",
+      "kota": "Bali",
+      "kode": "Bali",
+      "jenisTagihan": "Listrik Office",
+      "gedung": "Cab. Bali",
+      "alamat": "Jl. Taman Baruna No. 8 Blok Anggrek Kel. Jimbaran Kec. Kuta Selatan Kabupaten Badung - Bali",
+      "namaId": "Prama Dika Cendana",
+      "noId": "14391465276",
+      "allocations": [
+        {
+          "id": "a1",
+          "perusahaan": "PT. Dialogue Garmindo Utama",
+          "persentase": 20,
+          "nominalRef": 50000
+        },
+        {
+          "id": "a2",
+          "perusahaan": "CV. Sinar Anak Bangsa",
+          "persentase": 20,
+          "nominalRef": 50000
+        },
+        {
+          "id": "a3",
+          "perusahaan": "CV. Karya Anak Bangsa",
+          "persentase": 60,
+          "nominalRef": 150000
+        }
+      ]
+    },
+    {
+      "id": "m-bali-listrik-mess",
+      "kota": "Bali",
+      "kode": "Bali",
+      "jenisTagihan": "Listrik Mess",
+      "gedung": "Cab. Bali",
+      "alamat": "Jl. Taman Baruna No. 8 Blok Anggrek Kel. Jimbaran Kec. Kuta Selatan Kabupaten Badung - Bali",
+      "namaId": "Naomi CK",
+      "noId": "86236683909",
+      "allocations": [
+        {
+          "id": "a4",
+          "perusahaan": "PT. Bahtera Laju Nusantara",
+          "persentase": 50,
+          "nominalRef": 50000
+        },
+        {
+          "id": "a5",
+          "perusahaan": "CV. Bangun Citra Lestari",
+          "persentase": 50,
+          "nominalRef": 50000
+        }
+      ]
+    },
+    {
+      "id": "m-batam-internet",
+      "kota": "Batam",
+      "kode": "Batam",
+      "jenisTagihan": "Internet",
+      "gedung": "Cab. Batam",
+      "alamat": "Jalan Baloi Mas Permai Blok C no. 9 RT 03 RW 06, Kel. Baloi Indah, Kec. Lubuk Baja, Kota Batam",
+      "namaId": "Eko Siswanto",
+      "noId": "111605153461",
+      "allocations": [
+        {
+          "id": "a6",
+          "perusahaan": "CV. Immanuel Knitting",
+          "persentase": 65,
+          "nominalRef": 188000
+        },
+        {
+          "id": "a7",
+          "perusahaan": "CV. Bangun Citra Lestari",
+          "persentase": 35,
+          "nominalRef": 100000
+        }
+      ]
+    },
+    {
+      "id": "m-batam-listrik",
+      "kota": "Batam",
+      "kode": "Batam",
+      "jenisTagihan": "Listrik",
+      "gedung": "Cab. Batam",
+      "alamat": "Jalan Baloi Mas Permai Blok C no. 9 RT 03 RW 06, Kel. Baloi Indah, Kec. Lubuk Baja, Kota Batam",
+      "namaId": "Bumi Mas Putra Perkasa",
+      "noId": "151000289091",
+      "allocations": [
+        {
+          "id": "a8",
+          "perusahaan": "CV. Dialogue Putra Prima",
+          "persentase": 40,
+          "nominalRef": 100000
+        },
+        {
+          "id": "a9",
+          "perusahaan": "PT. Dialogue Garmindo Utama",
+          "persentase": 20,
+          "nominalRef": 50000
+        },
+        {
+          "id": "a10",
+          "perusahaan": "PT. Bahtera Laju Nusantara",
+          "persentase": 40,
+          "nominalRef": 100000
+        }
+      ]
+    },
+    {
+      "id": "m-kedungreja-listrik-mess",
+      "kota": "Kedungreja",
+      "kode": "Kedungreja",
+      "jenisTagihan": "Listrik Mess Perempuan",
+      "gedung": "Ged. Mess Perempuan",
+      "alamat": "Jl. Kedungreja No. 111",
+      "namaId": "Y-Teng Sudaryatno",
+      "noId": "525060159337",
+      "allocations": [
+        {
+          "id": "a11",
+          "perusahaan": "CV. Sinar Anak Bangsa",
+          "persentase": 72.73,
+          "nominalRef": 400000
+        },
+        {
+          "id": "a12",
+          "perusahaan": "PT. Dialogue Garmindo Utama",
+          "persentase": 27.27,
+          "nominalRef": 150000
+        }
+      ]
+    },
+    {
+      "id": "m-kedungreja-internet",
+      "kota": "Kedungreja",
+      "kode": "Kedungreja",
+      "jenisTagihan": "Internet",
+      "gedung": "Kantor Depan Kedungreja",
+      "alamat": "Jl. Raya Kedungreja No. 111",
+      "namaId": "Yan Mulya",
+      "noId": "0280000523136",
+      "allocations": [
+        {
+          "id": "a13",
+          "perusahaan": "PT. Bahtera Laju Nusantara",
+          "persentase": 6.18,
+          "nominalRef": 60000
+        },
+        {
+          "id": "a14",
+          "perusahaan": "CV. Bangun Citra Lestari",
+          "persentase": 12.37,
+          "nominalRef": 120000
+        },
+        {
+          "id": "a15",
+          "perusahaan": "CV. Immanuel Knitting",
+          "persentase": 6.18,
+          "nominalRef": 60000
+        },
+        {
+          "id": "a16",
+          "perusahaan": "CV. Karya Generasi Hebat",
+          "persentase": 6.18,
+          "nominalRef": 60000
+        },
+        {
+          "id": "a17",
+          "perusahaan": "CV. Karya Kreasi Nusantara",
+          "persentase": 32,
+          "nominalRef": 310310
+        },
+        {
+          "id": "a18",
+          "perusahaan": "PT. Rabat Abadi Jaya",
+          "persentase": 6.18,
+          "nominalRef": 60000
+        },
+        {
+          "id": "a19",
+          "perusahaan": "PT. Wahana Kasih Mulia",
+          "persentase": 6.18,
+          "nominalRef": 60000
+        },
+        {
+          "id": "a20",
+          "perusahaan": "CV. Sinar Anak Bangsa",
+          "persentase": 12.37,
+          "nominalRef": 120000
+        },
+        {
+          "id": "a21",
+          "perusahaan": "PT. Tirai Pelangi Nusantara",
+          "persentase": 6.18,
+          "nominalRef": 60000
+        },
+        {
+          "id": "a22",
+          "perusahaan": "CV. Karya Anak Bangsa",
+          "persentase": 6.18,
+          "nominalRef": 60000
+        }
+      ]
+    },
+    {
+      "id": "m-kedungreja-listrik-kantor",
+      "kota": "Kedungreja",
+      "kode": "Kedungreja",
+      "jenisTagihan": "Listrik Kantor Depan",
+      "gedung": "Kantor Depan Kedungreja",
+      "alamat": "Jl. Raya Kedungreja No. 111",
+      "namaId": "Tulus",
+      "noId": "525060106262",
+      "allocations": [
+        {
+          "id": "a23",
+          "perusahaan": "PT. Bahtera Laju Nusantara",
+          "persentase": 6.35,
+          "nominalRef": 200000
+        },
+        {
+          "id": "a24",
+          "perusahaan": "CV. Bangun Citra Lestari",
+          "persentase": 12.7,
+          "nominalRef": 400000
+        },
+        {
+          "id": "a25",
+          "perusahaan": "CV. Immanuel Knitting",
+          "persentase": 6.35,
+          "nominalRef": 200000
+        },
+        {
+          "id": "a26",
+          "perusahaan": "CV. Karya Generasi Hebat",
+          "persentase": 6.35,
+          "nominalRef": 200000
+        },
+        {
+          "id": "a27",
+          "perusahaan": "CV. Karya Kreasi Nusantara",
+          "persentase": 30.15,
+          "nominalRef": 950000
+        },
+        {
+          "id": "a28",
+          "perusahaan": "PT. Rabat Abadi Jaya",
+          "persentase": 6.35,
+          "nominalRef": 200000
+        },
+        {
+          "id": "a29",
+          "perusahaan": "PT. Wahana Kasih Mulia",
+          "persentase": 6.35,
+          "nominalRef": 200000
+        },
+        {
+          "id": "a30",
+          "perusahaan": "CV. Sinar Anak Bangsa",
+          "persentase": 12.7,
+          "nominalRef": 400000
+        },
+        {
+          "id": "a31",
+          "perusahaan": "PT. Tirai Pelangi Nusantara",
+          "persentase": 6.35,
+          "nominalRef": 200000
+        },
+        {
+          "id": "a32",
+          "perusahaan": "CV. Karya Anak Bangsa",
+          "persentase": 6.35,
+          "nominalRef": 200000
+        }
+      ]
+    },
+    {
+      "id": "m-kedungreja-listrik-gudang",
+      "kota": "Kedungreja",
+      "kode": "Kedungreja",
+      "jenisTagihan": "Listrik Gudang Selimut",
+      "gedung": "Gudang Selimut Kedungreja",
+      "alamat": "Jl. Raya Kedungreja No. 111",
+      "namaId": "Naomi Christiana K",
+      "noId": "525060141050",
+      "allocations": [
+        {
+          "id": "a33",
+          "perusahaan": "CV. Sinar Anak Bangsa",
+          "persentase": 70,
+          "nominalRef": 350000
+        },
+        {
+          "id": "a34",
+          "perusahaan": "CV. Karya Anak Bangsa",
+          "persentase": 30,
+          "nominalRef": 150000
+        }
+      ]
+    },
+    {
+      "id": "m-lampung-listrik",
+      "kota": "Lampung",
+      "kode": "Lampung",
+      "jenisTagihan": "Listrik",
+      "gedung": "Cab. Lampung",
+      "alamat": "Cabang Lampung",
+      "namaId": "Edy Susanto",
+      "noId": "14524391050",
+      "allocations": [
+        {
+          "id": "a35",
+          "perusahaan": "CV. Creative Indo Apparel",
+          "persentase": 25,
+          "nominalRef": 37500
+        },
+        {
+          "id": "a36",
+          "perusahaan": "PT. Tirai Pelangi Nusantara",
+          "persentase": 25,
+          "nominalRef": 37500
+        },
+        {
+          "id": "a37",
+          "perusahaan": "CV. Immanuel Knitting",
+          "persentase": 25,
+          "nominalRef": 37500
+        },
+        {
+          "id": "a38",
+          "perusahaan": "CV. Dialogue Putra Prima",
+          "persentase": 25,
+          "nominalRef": 37500
+        }
+      ]
+    },
+    {
+      "id": "m-lampung-keamanan",
+      "kota": "Lampung",
+      "kode": "Lampung",
+      "jenisTagihan": "Iuran Keamanan",
+      "gedung": "Cab. Lampung",
+      "alamat": "Cabang Lampung",
+      "namaId": "",
+      "noId": "",
+      "allocations": [
+        {
+          "id": "a39",
+          "perusahaan": "CV. Creative Indo Apparel",
+          "persentase": 25,
+          "nominalRef": 25000
+        },
+        {
+          "id": "a40",
+          "perusahaan": "PT. Tirai Pelangi Nusantara",
+          "persentase": 25,
+          "nominalRef": 25000
+        },
+        {
+          "id": "a41",
+          "perusahaan": "CV. Immanuel Knitting",
+          "persentase": 25,
+          "nominalRef": 25000
+        },
+        {
+          "id": "a42",
+          "perusahaan": "CV. Dialogue Putra Prima",
+          "persentase": 25,
+          "nominalRef": 25000
+        }
+      ]
+    },
+    {
+      "id": "m-makassar-listrik-kp",
+      "kota": "Makassar",
+      "kode": "Makassar",
+      "jenisTagihan": "Listrik KP",
+      "gedung": "Cab. Makassar",
+      "alamat": "Jl. Perintis Kemerdekaan KM 9 NO 3 RT 004 RW 001 Kelurahan Tamalanrea Indah Kecamatan Tamalanrea Kota Makassar",
+      "namaId": "Halim Wijaya",
+      "noId": "321300554141",
+      "allocations": [
+        {
+          "id": "a43",
+          "perusahaan": "PT. Dialogue Garmindo Utama",
+          "persentase": 5,
+          "nominalRef": 50000
+        },
+        {
+          "id": "a44",
+          "perusahaan": "CV. Bangun Citra Lestari",
+          "persentase": 5,
+          "nominalRef": 50000
+        },
+        {
+          "id": "a45",
+          "perusahaan": "PT. Bahtera Laju Nusantara",
+          "persentase": 18,
+          "nominalRef": 200000
+        },
+        {
+          "id": "a46",
+          "perusahaan": "PT. Rabat Abadi Jaya",
+          "persentase": 5,
+          "nominalRef": 50000
+        },
+        {
+          "id": "a47",
+          "perusahaan": "CV. Dialogue Putra Prima",
+          "persentase": 14,
+          "nominalRef": 150000
+        },
+        {
+          "id": "a48",
+          "perusahaan": "CV. Sinar Anak Bangsa",
+          "persentase": 14,
+          "nominalRef": 150000
+        },
+        {
+          "id": "a49",
+          "perusahaan": "CV. Karya Anak Bangsa",
+          "persentase": 39,
+          "nominalRef": 450000
+        }
+      ]
+    },
+    {
+      "id": "m-makassar-listrik-mess",
+      "kota": "Makassar",
+      "kode": "Makassar",
+      "jenisTagihan": "Listrik Mess",
+      "gedung": "Cab. Makassar",
+      "alamat": "Jl. Perintis Kemerdekaan KM 9 NO 3 RT 004 RW 001 Kelurahan Tamalanrea Indah Kecamatan Tamalanrea Kota Makassar",
+      "namaId": "Halim Wijaya",
+      "noId": "321300554180",
+      "allocations": [
+        {
+          "id": "a50",
+          "perusahaan": "PT. Rabat Abadi Jaya",
+          "persentase": 50,
+          "nominalRef": 143990
+        },
+        {
+          "id": "a51",
+          "perusahaan": "CV. Sinar Anak Bangsa",
+          "persentase": 50,
+          "nominalRef": 143990
+        }
+      ]
+    },
+    {
+      "id": "m-mess24-listrik",
+      "kota": "Mess 24",
+      "kode": "Mess 24",
+      "jenisTagihan": "Listrik",
+      "gedung": "Ged. Pluit",
+      "alamat": "Jalan Pluit Murni RY 24",
+      "namaId": "Tjandra Wirawan",
+      "noId": "54210408221",
+      "allocations": [
+        {
+          "id": "a52",
+          "perusahaan": "CV. Bangun Citra Lestari",
+          "persentase": 50,
+          "nominalRef": 434619
+        },
+        {
+          "id": "a53",
+          "perusahaan": "PT. Bahtera Laju Nusantara",
+          "persentase": 50,
+          "nominalRef": 434619
+        }
+      ]
+    },
+    {
+      "id": "m-mess24-keamanan",
+      "kota": "Mess 24",
+      "kode": "Mess 24",
+      "jenisTagihan": "Iuran Keamanan",
+      "gedung": "Ged. Pluit",
+      "alamat": "Jalan Pluit Murni RY 24",
+      "namaId": "Ir. Ronald Sulistyo B MBA",
+      "noId": "",
+      "allocations": [
+        {
+          "id": "a54",
+          "perusahaan": "PT. Putera Raja Sejahtera",
+          "persentase": 75,
+          "nominalRef": 300000
+        },
+        {
+          "id": "a55",
+          "perusahaan": "CV. Bangun Citra Lestari",
+          "persentase": 12.5,
+          "nominalRef": 50000
+        },
+        {
+          "id": "a56",
+          "perusahaan": "PT. Bahtera Laju Nusantara",
+          "persentase": 12.5,
+          "nominalRef": 50000
+        }
+      ]
+    },
+    {
+      "id": "m-pluitmk-pdam",
+      "kota": "Pluit MK",
+      "kode": "Pluit MK",
+      "jenisTagihan": "PDAM",
+      "gedung": "Ged. Pluit MK",
+      "alamat": "Jalan Pluit Karang Manis VI, RT 06 RW 08 Blok O6 Timur No 05, Penjaringan, Jakarta Utara",
+      "namaId": "Irwan Supargo",
+      "noId": "000102597",
+      "allocations": [
+        {
+          "id": "a57",
+          "perusahaan": "PT. Tirai Pelangi Nusantara",
+          "persentase": 30,
+          "nominalRef": 291505
+        },
+        {
+          "id": "a58",
+          "perusahaan": "CV. Bangun Citra Lestari",
+          "persentase": 50,
+          "nominalRef": 485842
+        },
+        {
+          "id": "a59",
+          "perusahaan": "PT. Bahtera Laju Nusantara",
+          "persentase": 20,
+          "nominalRef": 194337
+        }
+      ]
+    },
+    {
+      "id": "m-palembang-pdam",
+      "kota": "Palembang",
+      "kode": "Palembang",
+      "jenisTagihan": "PDAM",
+      "gedung": "Cab. Palembang",
+      "alamat": "Jl. H. M. Noerdin Pandji, Ruko Sriwalk Block F1B No.15, Sukamaju, Sako, Kota Palembang, Sumatera Selatan 30161",
+      "namaId": "Sylviana Kusma",
+      "noId": "56508000083",
+      "allocations": [
+        {
+          "id": "a60",
+          "perusahaan": "CV. Sinar Anak Bangsa",
+          "persentase": 50,
+          "nominalRef": 360250
+        },
+        {
+          "id": "a61",
+          "perusahaan": "CV. Karya Anak Bangsa",
+          "persentase": 50,
+          "nominalRef": 360250
+        }
+      ]
+    },
+    {
+      "id": "m-surabaya-iuran-rt",
+      "kota": "Surabaya",
+      "kode": "Surabaya",
+      "jenisTagihan": "Iuran RT 04 RW 11",
+      "gedung": "Cab. Surabaya",
+      "alamat": "Jl. Rungkut Asri II RL I A/26 RT 04 RW 11 Kelurahan Kali Rungkut Kecamatan Rungkut Kota Surabaya",
+      "namaId": "",
+      "noId": "",
+      "allocations": [
+        {
+          "id": "a62",
+          "perusahaan": "PT. Bahtera Laju Nusantara",
+          "persentase": 25,
+          "nominalRef": 150000
+        },
+        {
+          "id": "a63",
+          "perusahaan": "PT. Rabat Abadi Jaya",
+          "persentase": 25,
+          "nominalRef": 150000
+        },
+        {
+          "id": "a64",
+          "perusahaan": "CV. Bangun Citra Lestari",
+          "persentase": 50,
+          "nominalRef": 300000
+        }
+      ]
+    },
+    {
+      "id": "m-surabaya-listrik",
+      "kota": "Surabaya",
+      "kode": "Surabaya",
+      "jenisTagihan": "Listrik",
+      "gedung": "Cab. Surabaya",
+      "alamat": "Jl. Rungkut Asri II RL I A/26 RT 04 RW 11 Kelurahan Kali Rungkut Kecamatan Rungkut Kota Surabaya",
+      "namaId": "Maria Kresnawaty",
+      "noId": "511432654449",
+      "allocations": [
+        {
+          "id": "a65",
+          "perusahaan": "CV. Bangun Citra Lestari",
+          "persentase": 92.5,
+          "nominalRef": 1716142
+        },
+        {
+          "id": "a66",
+          "perusahaan": "CV. Dialogue Putra Prima",
+          "persentase": 7.5,
+          "nominalRef": 139147
+        }
+      ]
+    }
+  ],
+  "inputans": [
+    {
+      "id": "inp-1",
+      "no": 1,
+      "masterId": "m-pluitmk-pdam",
+      "kota": "Pluit MK",
+      "kode": "Pluit MK",
+      "jenis": "PDAM",
+      "gedung": "Ged. Pluit MK",
+      "idPelanggan": "000102597",
+      "namaId": "Irwan Supargo",
+      "alamat": "Jalan Pluit Karang Manis VI, RT 06 RW 08 Blok O6 Timur No 05, Penjaringan, Jakarta Utara",
+      "tglInput": "2026-06-22",
+      "bulan": "Mei 2026",
+      "total": 936684,
+      "pembagian": [
+        {
+          "id": "p-1-1",
+          "noInputan": 1,
+          "noMemo": "016/P/Pluit MK-CAB/2026",
+          "namaPt": "PT. Tirai Pelangi Nusantara",
+          "persentase": 30,
+          "nominal": 281005
+        },
+        {
+          "id": "p-1-2",
+          "noInputan": 1,
+          "noMemo": "017/P/Pluit MK-CAB/2026",
+          "namaPt": "CV. Bangun Citra Lestari",
+          "persentase": 50,
+          "nominal": 468342
+        },
+        {
+          "id": "p-1-3",
+          "noInputan": 1,
+          "noMemo": "018/P/Pluit MK-CAB/2026",
+          "namaPt": "PT. Bahtera Laju Nusantara",
+          "persentase": 20,
+          "nominal": 187337
+        }
+      ]
+    },
+    {
+      "id": "inp-2",
+      "no": 2,
+      "masterId": "m-makassar-listrik-mess",
+      "kota": "Makassar",
+      "kode": "Makassar",
+      "jenis": "Listrik Mess",
+      "gedung": "Cab. Makassar",
+      "idPelanggan": "321300554180",
+      "namaId": "Halim Wijaya",
+      "alamat": "Jl. Perintis Kemerdekaan KM 9 NO 3 RT 004 RW 001 Kelurahan Tamalanrea Indah Kecamatan Tamalanrea Kota Makassar",
+      "tglInput": "2026-07-08",
+      "bulan": "Juni 2026",
+      "total": 609500,
+      "pembagian": [
+        {
+          "id": "p-2-1",
+          "noInputan": 2,
+          "noMemo": "001/P/Makassar-CAB/2026",
+          "namaPt": "PT. Rabat Abadi Jaya",
+          "persentase": 50,
+          "nominal": 304750
+        },
+        {
+          "id": "p-2-2",
+          "noInputan": 2,
+          "noMemo": "002/P/Makassar-CAB/2026",
+          "namaPt": "CV. Sinar Anak Bangsa",
+          "persentase": 50,
+          "nominal": 304750
+        }
+      ]
+    },
+    {
+      "id": "inp-3",
+      "no": 3,
+      "masterId": "m-batam-listrik",
+      "kota": "Batam",
+      "kode": "Batam",
+      "jenis": "Listrik",
+      "gedung": "Cab. Batam",
+      "idPelanggan": "151000289091",
+      "namaId": "Bumi Mas Putra Perkasa",
+      "alamat": "Jalan Baloi Mas Permai Blok C no. 9 RT 03 RW 06, Kel. Baloi Indah, Kec. Lubuk Baja, Kota Batam",
+      "tglInput": "2026-07-10",
+      "bulan": "Juni 2026",
+      "total": 251149,
+      "pembagian": [
+        {
+          "id": "p-3-1",
+          "noInputan": 3,
+          "noMemo": "011/P/Batam-CAB/2026",
+          "namaPt": "CV. Dialogue Putra Prima",
+          "persentase": 40,
+          "nominal": 100460
+        },
+        {
+          "id": "p-3-2",
+          "noInputan": 3,
+          "noMemo": "012/P/Batam-CAB/2026",
+          "namaPt": "PT. Dialogue Garmindo Utama",
+          "persentase": 20,
+          "nominal": 50230
+        },
+        {
+          "id": "p-3-3",
+          "noInputan": 3,
+          "noMemo": "013/P/Batam-CAB/2026",
+          "namaPt": "PT. Bahtera Laju Nusantara",
+          "persentase": 40,
+          "nominal": 100459
+        }
+      ]
+    },
+    {
+      "id": "inp-4",
+      "no": 4,
+      "masterId": "m-palembang-pdam",
+      "kota": "Palembang",
+      "kode": "Palembang",
+      "jenis": "PDAM",
+      "gedung": "Cab. Palembang",
+      "idPelanggan": "56508000083",
+      "namaId": "Sylviana Kusma",
+      "alamat": "Jl. H. M. Noerdin Pandji, Ruko Sriwalk Block F1B No.15, Sukamaju, Sako, Kota Palembang, Sumatera Selatan 30161",
+      "tglInput": "2026-07-13",
+      "bulan": "Juni 2026",
+      "total": 720500,
+      "pembagian": [
+        {
+          "id": "p-4-1",
+          "noInputan": 4,
+          "noMemo": "001/P/Palembang-CAB/2026",
+          "namaPt": "CV. Sinar Anak Bangsa",
+          "persentase": 50,
+          "nominal": 360250
+        },
+        {
+          "id": "p-4-2",
+          "noInputan": 4,
+          "noMemo": "002/P/Palembang-CAB/2026",
+          "namaPt": "CV. Karya Anak Bangsa",
+          "persentase": 50,
+          "nominal": 360250
+        }
+      ]
+    },
+    {
+      "id": "inp-5",
+      "no": 5,
+      "masterId": "m-surabaya-iuran-rt",
+      "kota": "Surabaya",
+      "kode": "Surabaya",
+      "jenis": "Iuran RT 04 RW 11",
+      "gedung": "Cab. Surabaya",
+      "idPelanggan": "",
+      "namaId": "",
+      "alamat": "Jl. Rungkut Asri II RL I A/26 RT 04 RW 11 Kelurahan Kali Rungkut Kecamatan Rungkut Kota Surabaya",
+      "tglInput": "2026-07-14",
+      "bulan": "Juni 2026",
+      "total": 600000,
+      "pembagian": [
+        {
+          "id": "p-5-1",
+          "noInputan": 5,
+          "noMemo": "049/P/Surabaya-CAB/2026",
+          "namaPt": "PT. Bahtera Laju Nusantara",
+          "persentase": 25,
+          "nominal": 150000
+        },
+        {
+          "id": "p-5-2",
+          "noInputan": 5,
+          "noMemo": "050/P/Surabaya-CAB/2026",
+          "namaPt": "PT. Rabat Abadi Jaya",
+          "persentase": 25,
+          "nominal": 150000
+        },
+        {
+          "id": "p-5-3",
+          "noInputan": 5,
+          "noMemo": "051/P/Surabaya-CAB/2026",
+          "namaPt": "CV. Bangun Citra Lestari",
+          "persentase": 50,
+          "nominal": 300000
+        }
+      ]
+    },
+    {
+      "id": "inp-6",
+      "no": 6,
+      "masterId": "m-surabaya-listrik",
+      "kota": "Surabaya",
+      "kode": "Surabaya",
+      "jenis": "Listrik",
+      "gedung": "Cab. Surabaya",
+      "idPelanggan": "511432654449",
+      "namaId": "Maria Kresnawaty",
+      "alamat": "Jl. Rungkut Asri II RL I A/26 RT 04 RW 11 Kelurahan Kali Rungkut Kecamatan Rungkut Kota Surabaya",
+      "tglInput": "2026-07-14",
+      "bulan": "Juni 2026",
+      "total": 1855289,
+      "pembagian": [
+        {
+          "id": "p-6-1",
+          "noInputan": 6,
+          "noMemo": "052/P/Surabaya-CAB/2026",
+          "namaPt": "CV. Bangun Citra Lestari",
+          "persentase": 92.5,
+          "nominal": 1716142
+        },
+        {
+          "id": "p-6-2",
+          "noInputan": 6,
+          "noMemo": "053/P/Surabaya-CAB/2026",
+          "namaPt": "CV. Dialogue Putra Prima",
+          "persentase": 7.5,
+          "nominal": 139147
+        }
+      ]
+    },
+    {
+      "id": "inp-7",
+      "no": 7,
+      "masterId": "m-bali-listrik-mess",
+      "kota": "Bali",
+      "kode": "Bali",
+      "jenis": "Listrik Mess",
+      "gedung": "Cab. Bali",
+      "idPelanggan": "86236683909",
+      "namaId": "Naomi CK",
+      "alamat": "Jl. Taman Baruna No. 8 Blok Anggrek Kel. Jimbaran Kec. Kuta Selatan Kabupaten Badung - Bali",
+      "tglInput": "2026-07-15",
+      "bulan": "Juni 2026",
+      "total": 104500,
+      "pembagian": [
+        {
+          "id": "p-7-1",
+          "noInputan": 7,
+          "noMemo": "001/P/Bali-CAB/2026",
+          "namaPt": "PT. Bahtera Laju Nusantara",
+          "persentase": 50,
+          "nominal": 52250
+        },
+        {
+          "id": "p-7-2",
+          "noInputan": 7,
+          "noMemo": "002/P/Bali-CAB/2026",
+          "namaPt": "CV. Bangun Citra Lestari",
+          "persentase": 50,
+          "nominal": 52250
+        }
+      ]
+    },
+    {
+      "id": "inp-8",
+      "no": 8,
+      "masterId": "m-batam-internet",
+      "kota": "Batam",
+      "kode": "Batam",
+      "jenis": "Internet",
+      "gedung": "Cab. Batam",
+      "idPelanggan": "111605153461",
+      "namaId": "Eko Siswanto",
+      "alamat": "Jalan Baloi Mas Permai Blok C no. 9 RT 03 RW 06, Kel. Baloi Indah, Kec. Lubuk Baja, Kota Batam",
+      "tglInput": "2026-07-16",
+      "bulan": "Juni 2026",
+      "total": 293000,
+      "pembagian": [
+        {
+          "id": "p-8-1",
+          "noInputan": 8,
+          "noMemo": "014/P/Batam-CAB/2026",
+          "namaPt": "CV. Immanuel Knitting",
+          "persentase": 65,
+          "nominal": 190450
+        },
+        {
+          "id": "p-8-2",
+          "noInputan": 8,
+          "noMemo": "015/P/Batam-CAB/2026",
+          "namaPt": "CV. Bangun Citra Lestari",
+          "persentase": 35,
+          "nominal": 102550
+        }
+      ]
+    },
+    {
+      "id": "inp-9",
+      "no": 9,
+      "masterId": "m-mess24-listrik",
+      "kota": "Mess 24",
+      "kode": "Mess 24",
+      "jenis": "Listrik",
+      "gedung": "Ged. Pluit",
+      "idPelanggan": "54210408221",
+      "namaId": "Tjandra Wirawan",
+      "alamat": "Jalan Pluit Murni RY 24",
+      "tglInput": "2026-07-16",
+      "bulan": "Juni 2026",
+      "total": 702524,
+      "pembagian": [
+        {
+          "id": "p-9-1",
+          "noInputan": 9,
+          "noMemo": "032/P/Mess 24-CAB/2026",
+          "namaPt": "CV. Bangun Citra Lestari",
+          "persentase": 50,
+          "nominal": 351262
+        },
+        {
+          "id": "p-9-2",
+          "noInputan": 9,
+          "noMemo": "033/P/Mess 24-CAB/2026",
+          "namaPt": "PT. Bahtera Laju Nusantara",
+          "persentase": 50,
+          "nominal": 351262
+        }
+      ]
+    },
+    {
+      "id": "inp-10",
+      "no": 10,
+      "masterId": "m-pluitmk-pdam",
+      "kota": "Pluit MK",
+      "kode": "Pluit MK",
+      "jenis": "PDAM",
+      "gedung": "Ged. Pluit MK",
+      "idPelanggan": "000102597",
+      "namaId": "Irwan Supargo",
+      "alamat": "Jalan Pluit Karang Manis VI, RT 06 RW 08 Blok O6 Timur No 05, Penjaringan, Jakarta Utara",
+      "tglInput": "2026-07-16",
+      "bulan": "Juni 2026",
+      "total": 971684,
+      "pembagian": [
+        {
+          "id": "p-10-1",
+          "noInputan": 10,
+          "noMemo": "019/P/Pluit MK-CAB/2026",
+          "namaPt": "PT. Tirai Pelangi Nusantara",
+          "persentase": 30,
+          "nominal": 291505
+        },
+        {
+          "id": "p-10-2",
+          "noInputan": 10,
+          "noMemo": "020/P/Pluit MK-CAB/2026",
+          "namaPt": "CV. Bangun Citra Lestari",
+          "persentase": 50,
+          "nominal": 485842
+        },
+        {
+          "id": "p-10-3",
+          "noInputan": 10,
+          "noMemo": "021/P/Pluit MK-CAB/2026",
+          "namaPt": "PT. Bahtera Laju Nusantara",
+          "persentase": 20,
+          "nominal": 194337
+        }
+      ]
+    }
+  ],
+  "semesters": [
+    {
+      "id": "sem-2026-pluitmk",
+      "tahun": 2026,
+      "periodeLabel": "Jan - Des 2026",
+      "evaluasiRentang": "12bulan",
+      "area": "Pluit MK",
+      "alamat": "Jalan Pluit Karang Manis VI, RT 06 RW 08 Blok O6 Timur No 05, Penjaringan, Jakarta Utara",
+      "metode": "omset",
+      "hanyaYangSewa": true,
+      "accApproved": false,
+      "memoNomor": "001/MU/KP-PluitMK/007/10/2026",
+      "memoTanggal": "2026-10-13",
+      "memoDari": "Direksi",
+      "memoPenandatangan": "Naomi Christiana Kusmanto",
+      "memoKota": "Cimahi",
+      "notes": [
+        "Pembagian Biaya Utilitas mengacu pada persentase (%) yang telah ditetapkan berdasarkan evaluasi omset dan status sewa.",
+        "Pembayaran dilakukan paling lambat tanggal 10 setiap bulannya melalui rekening yang telah ditentukan."
+      ],
+      "updatedAt": "2026-07-16",
+      "companies": [
+        {
+          "id": "sc-1",
+          "kodePt": "BCL",
+          "namaPt": "CV. Bangun Citra Lestari",
+          "omsetBulanan": [
+            347175747,
+            226680689,
+            208030756,
+            507556483,
+            507917649,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 24,
+          "sewa": true
+        },
+        {
+          "id": "sc-2",
+          "kodePt": "IMMA",
+          "namaPt": "CV. Immanuel Knitting",
+          "omsetBulanan": [
+            209970774,
+            152898667,
+            101733146,
+            36132116,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 8,
+          "sewa": true
+        },
+        {
+          "id": "sc-3",
+          "kodePt": "TIRAI",
+          "namaPt": "PT. Tirai Pelangi Nusantara",
+          "omsetBulanan": [
+            351564280,
+            149965515,
+            92439621,
+            255934326,
+            263750842,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 16,
+          "sewa": true
+        },
+        {
+          "id": "sc-4",
+          "kodePt": "DGU",
+          "namaPt": "PT. Dialogue Garmindo Utama",
+          "omsetBulanan": [
+            525234924,
+            442900537,
+            213162630,
+            430414844,
+            434175584,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 28,
+          "sewa": true
+        },
+        {
+          "id": "sc-5",
+          "kodePt": "PRS",
+          "namaPt": "PT. Putera Raja Sejahtera",
+          "omsetBulanan": [
+            123644606,
+            94516020,
+            85690692,
+            203771212,
+            72578400,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 10,
+          "sewa": true
+        },
+        {
+          "id": "sc-6",
+          "kodePt": "BLN",
+          "namaPt": "PT. Bahtera Laju Nusantara",
+          "omsetBulanan": [
+            479167067,
+            339215920,
+            261874900,
+            681487955,
+            357596615,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 29,
+          "sewa": true
+        }
+      ],
+      "costs": [
+        {
+          "id": "cost-pluit-1",
+          "gedung": "Ged. Pluit MK",
+          "idPelanggan": "",
+          "namaId": "",
+          "keterangan": "Listrik",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 937113,
+          "allocations": {
+            "sc-6": 100
+          }
+        },
+        {
+          "id": "cost-pluit-2",
+          "gedung": "Ged. Pluit MK",
+          "idPelanggan": "",
+          "namaId": "",
+          "keterangan": "Keamanan",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 550000,
+          "allocations": {
+            "sc-3": 27.27,
+            "sc-5": 36.36,
+            "sc-2": 36.37
+          }
+        },
+        {
+          "id": "cost-pluit-3",
+          "gedung": "Ged. Pluit MK",
+          "idPelanggan": "000102597",
+          "namaId": "Irwan Supargo",
+          "keterangan": "PDAM",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 1000000,
+          "allocations": {
+            "sc-4": 60,
+            "sc-1": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "sem-2026-surabaya",
+      "tahun": 2026,
+      "periodeLabel": "Juli - Des 2026",
+      "evaluasiRentang": "sem2",
+      "area": "Surabaya",
+      "alamat": "Jl. Rungkut Asri II RL I A/26 RT 04 RW 11 Kelurahan Kali Rungkut Kecamatan Rungkut Kota Surabaya",
+      "metode": "omset",
+      "hanyaYangSewa": true,
+      "accApproved": false,
+      "memoNomor": "012/MU/KP-Surabaya/007/10/2026",
+      "memoTanggal": "2026-10-13",
+      "memoDari": "Direksi",
+      "memoPenandatangan": "Naomi Christiana Kusmanto",
+      "memoKota": "Cimahi",
+      "notes": [
+        "Untuk Biaya Listrik dikarenakan nilai biaya setiap bulannya tidak tetap, maka kami melakukan pembagian berdasarkan persentase. Nilai rupiah yang dicantumkan hanya sebagai simulasi berdasarkan nilai rata-rata biaya yang sudah terjadi. Harap pembelian token listrik mengacu pada persentase yang sudah ditetapkan sesuai kebutuhan.",
+        "Untuk pembayaran Biaya PDAM dibayarkan dahulu oleh BCL paling lambat tanggal 10 setiap bulannya melalui Setor Tunai ke Rekening BCA 1571576088 atas nama Daniel Susilo, untuk perusahaan lainnya yang mendapatkan pembagian biaya akan membayarkan secara tunai kepada perusahaan yang menalangi. Bila semua perusahaan sudah melakukan pembayaran, maka perusahaan yang menalangi dapat menukar Bukti Pembayaran Biaya Asli (Total Biaya) ke Finance Support untuk dibuatkan Kwitansi Pembagian Biaya Internet per Perusahaan."
+      ],
+      "updatedAt": "2026-10-13",
+      "gedungAddresses": {
+        "1. Gedung PT Bahtera Laju Nusantara dan PT Rabat Abadi Jaya": "Jl. Rungkut Asri II RL I A/26 RT 04 RW 11 Kelurahan Kali Rungkut Kecamatan Rungkut Kota Surabaya",
+        "2. Gedung CV Bangun Citra Lestari dan CV Dialogue Putra Prima": "Jl. Rungkut Asri II RL I A / 26 RT 04 RW 11 Kelurahan Kali Rungkut Kecamatan Rungkut Kota Surabaya",
+        "3. Gedung Ekspedisi Bersama": "Jl. Rungkut Asri Utara VI No. 32 Kalirungkut Surabaya"
+      },
+      "gedungCompanies": {
+        "1. Gedung PT Bahtera Laju Nusantara dan PT Rabat Abadi Jaya": [
+          "sby-bln",
+          "sby-raj"
+        ],
+        "2. Gedung CV Bangun Citra Lestari dan CV Dialogue Putra Prima": [
+          "sby-bcl",
+          "sby-dpp"
+        ],
+        "3. Gedung Ekspedisi Bersama": [
+          "sby-kab",
+          "sby-sab",
+          "sby-bln",
+          "sby-raj",
+          "sby-bcl",
+          "sby-cia"
+        ]
+      },
+      "companies": [
+        {
+          "id": "sby-bln",
+          "kodePt": "BLN",
+          "namaPt": "PT. Bahtera Laju Nusantara",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 15,
+          "sewa": true
+        },
+        {
+          "id": "sby-raj",
+          "kodePt": "RAJ",
+          "namaPt": "PT. Rabat Abadi Jaya",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 18,
+          "sewa": true
+        },
+        {
+          "id": "sby-bcl",
+          "kodePt": "BCL",
+          "namaPt": "CV. Bangun Citra Lestari",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 25,
+          "sewa": true
+        },
+        {
+          "id": "sby-dpp",
+          "kodePt": "DPP",
+          "namaPt": "CV. Dialogue Putra Prima",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 10,
+          "sewa": true
+        },
+        {
+          "id": "sby-kab",
+          "kodePt": "KAB",
+          "namaPt": "CV. Karya Anak Bangsa",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 12,
+          "sewa": true
+        },
+        {
+          "id": "sby-sab",
+          "kodePt": "SAB",
+          "namaPt": "CV. Sinar Anak Bangsa",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 14,
+          "sewa": true
+        },
+        {
+          "id": "sby-cia",
+          "kodePt": "CIA",
+          "namaPt": "CV. Creative Indo Apparel",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 8,
+          "sewa": true
+        }
+      ],
+      "costs": [
+        {
+          "id": "sby-c1",
+          "gedung": "1. Gedung PT Bahtera Laju Nusantara dan PT Rabat Abadi Jaya",
+          "idPelanggan": "1120006",
+          "namaId": "Clara Irawati",
+          "keterangan": "PDAM",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 250000,
+          "allocations": {
+            "sby-raj": 100
+          }
+        },
+        {
+          "id": "sby-c2",
+          "gedung": "1. Gedung PT Bahtera Laju Nusantara dan PT Rabat Abadi Jaya",
+          "idPelanggan": "152310222960",
+          "namaId": "Eko Siswanto",
+          "keterangan": "Internet",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 250000,
+          "allocations": {
+            "sby-raj": 100
+          }
+        },
+        {
+          "id": "sby-c3",
+          "gedung": "1. Gedung PT Bahtera Laju Nusantara dan PT Rabat Abadi Jaya",
+          "idPelanggan": "03199044591",
+          "namaId": "Sihar William",
+          "keterangan": "Internet",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 350000,
+          "allocations": {
+            "sby-bln": 100
+          }
+        },
+        {
+          "id": "sby-c4",
+          "gedung": "1. Gedung PT Bahtera Laju Nusantara dan PT Rabat Abadi Jaya",
+          "idPelanggan": "32900966899",
+          "namaId": "Clara Irawati",
+          "keterangan": "Listrik",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 1600000,
+          "allocations": {
+            "sby-bln": 31,
+            "sby-raj": 69
+          }
+        },
+        {
+          "id": "sby-c5",
+          "gedung": "1. Gedung PT Bahtera Laju Nusantara dan PT Rabat Abadi Jaya",
+          "idPelanggan": "02114965",
+          "namaId": "Clara Irawati",
+          "keterangan": "Gas PGN",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 100000,
+          "allocations": {
+            "sby-bln": 100
+          }
+        },
+        {
+          "id": "sby-c6",
+          "gedung": "1. Gedung PT Bahtera Laju Nusantara dan PT Rabat Abadi Jaya",
+          "idPelanggan": "",
+          "namaId": "",
+          "keterangan": "Keamanan & Kebersihan",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 300000,
+          "allocations": {
+            "sby-bln": 50,
+            "sby-raj": 50
+          }
+        },
+        {
+          "id": "sby-c7",
+          "gedung": "2. Gedung CV Bangun Citra Lestari dan CV Dialogue Putra Prima",
+          "idPelanggan": "1120008",
+          "namaId": "Maria Kresnawati",
+          "keterangan": "PDAM",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 360000,
+          "allocations": {
+            "sby-bcl": 100
+          }
+        },
+        {
+          "id": "sby-c8",
+          "gedung": "2. Gedung CV Bangun Citra Lestari dan CV Dialogue Putra Prima",
+          "idPelanggan": "152310236248",
+          "namaId": "Linda Wahyuni",
+          "keterangan": "Internet",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 313800,
+          "allocations": {
+            "sby-bcl": 100
+          }
+        },
+        {
+          "id": "sby-c9",
+          "gedung": "2. Gedung CV Bangun Citra Lestari dan CV Dialogue Putra Prima",
+          "idPelanggan": "511432654449",
+          "namaId": "Maria Kresnawati",
+          "keterangan": "Listrik",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 2000000,
+          "allocations": {
+            "sby-bcl": 92.5,
+            "sby-dpp": 7.5
+          }
+        },
+        {
+          "id": "sby-c10",
+          "gedung": "2. Gedung CV Bangun Citra Lestari dan CV Dialogue Putra Prima",
+          "idPelanggan": "",
+          "namaId": "",
+          "keterangan": "Keamanan & Kebersihan",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 300000,
+          "allocations": {
+            "sby-bcl": 100
+          }
+        },
+        {
+          "id": "sby-c11",
+          "gedung": "3. Gedung Ekspedisi Bersama",
+          "idPelanggan": "32122215547",
+          "namaId": "RUDIONO ISKANDAR ABD GANI",
+          "keterangan": "Listrik (PLN)",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 750000,
+          "allocations": {
+            "sby-kab": 13,
+            "sby-sab": 33,
+            "sby-raj": 20,
+            "sby-bcl": 34
+          }
+        },
+        {
+          "id": "sby-c12",
+          "gedung": "3. Gedung Ekspedisi Bersama",
+          "idPelanggan": "0152-310241831",
+          "namaId": "HERAWATI INDAH KUSUMA",
+          "keterangan": "Internet (Wifi)",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 316350,
+          "allocations": {
+            "sby-bln": 100
+          }
+        },
+        {
+          "id": "sby-c13",
+          "gedung": "3. Gedung Ekspedisi Bersama",
+          "idPelanggan": "112 1294",
+          "namaId": "DR. RUSLAN",
+          "keterangan": "PDAM",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 500000,
+          "allocations": {
+            "sby-kab": 30,
+            "sby-sab": 30,
+            "sby-bcl": 40
+          }
+        },
+        {
+          "id": "sby-c14",
+          "gedung": "3. Gedung Ekspedisi Bersama",
+          "idPelanggan": "",
+          "namaId": "",
+          "keterangan": "Iuran Keamanan",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 300000,
+          "allocations": {
+            "sby-cia": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "sem-2026-makassar",
+      "tahun": 2026,
+      "periodeLabel": "Juli - Des 2026",
+      "evaluasiRentang": "sem2",
+      "area": "Makassar",
+      "alamat": "Jl. Perintis Kemerdekaan KM 9 NO 3 RT 004 RW 001 Kelurahan Tamalanrea Indah Kecamatan Tamalanrea Kota Makassar",
+      "metode": "omset",
+      "hanyaYangSewa": true,
+      "accApproved": true,
+      "accDate": "2026-10-13",
+      "memoNomor": "015/MU/KP-Makasar/007/10/2026",
+      "memoTanggal": "2026-10-13",
+      "memoDari": "Direksi",
+      "memoPenandatangan": "Naomi Christiana Kusmanto",
+      "memoKota": "Cimahi",
+      "notes": [
+        "Pembagian Biaya Listrik Sesuai dengan persentase (%) yang telah ditentukan.",
+        "Untuk pembayaran Biaya Listrik dibayarkan dahulu oleh RAJ paling lambat tanggal 20 setiap bulannya melalui Setor Tunai ke Rekening BCA 1571576088 atas nama Daniel Susilo, untuk perusahaan lainnya yang mendapatkan pembagian biaya akan membayarkan secara tunai kepada perusahaan yang menalangi. Bila semua perusahaan sudah melakukan pembayaran, maka perusahaan yang menalangi dapat menukar Bukti Pembayaran Biaya Asli (Total Biaya) ke Finance Support untuk dibuatkan Kwitansi Pembagian Biaya Listrik per Perusahaan."
+      ],
+      "updatedAt": "2026-10-13",
+      "companies": [
+        {
+          "id": "mks-dgu",
+          "kodePt": "DGU",
+          "namaPt": "PT. Dialogue Garmindo Utama",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 8,
+          "sewa": true
+        },
+        {
+          "id": "mks-bcl",
+          "kodePt": "BCL",
+          "namaPt": "CV. Bangun Citra Lestari",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 8,
+          "sewa": true
+        },
+        {
+          "id": "mks-bln",
+          "kodePt": "BLN",
+          "namaPt": "PT. Bahtera Laju Nusantara",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 18,
+          "sewa": true
+        },
+        {
+          "id": "mks-raj",
+          "kodePt": "RAJ",
+          "namaPt": "PT. Rabat Abadi Jaya",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 10,
+          "sewa": true
+        },
+        {
+          "id": "mks-dpp",
+          "kodePt": "DPP",
+          "namaPt": "CV. Dialogue Putra Prima",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 14,
+          "sewa": true
+        },
+        {
+          "id": "mks-cia",
+          "kodePt": "CIA",
+          "namaPt": "CV. Creative Indo Apparel",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 6,
+          "sewa": true
+        },
+        {
+          "id": "mks-sab",
+          "kodePt": "SAB",
+          "namaPt": "CV. Sinar Anak Bangsa",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 14,
+          "sewa": true
+        },
+        {
+          "id": "mks-kab",
+          "kodePt": "KAB",
+          "namaPt": "CV. Karya Anak Bangsa",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 25,
+          "sewa": true
+        }
+      ],
+      "costs": [
+        {
+          "id": "mks-c1",
+          "gedung": "Cab. Makassar",
+          "idPelanggan": "04118993223",
+          "namaId": "Herman (A5 DGU)",
+          "keterangan": "INTERNET",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 466200,
+          "allocations": {
+            "mks-dgu": 100
+          }
+        },
+        {
+          "id": "mks-c2",
+          "gedung": "Cab. Makassar",
+          "idPelanggan": "200409111",
+          "namaId": "Halim Wijaya",
+          "keterangan": "PDAM",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 638468,
+          "allocations": {
+            "mks-dpp": 100
+          }
+        },
+        {
+          "id": "mks-c3",
+          "gedung": "Cab. Makassar",
+          "idPelanggan": "321300554141",
+          "namaId": "Halim Wijaya",
+          "keterangan": "LISTRIK KP",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 1100000,
+          "allocations": {
+            "mks-dgu": 5,
+            "mks-bcl": 5,
+            "mks-bln": 18,
+            "mks-raj": 5,
+            "mks-dpp": 14,
+            "mks-sab": 14,
+            "mks-kab": 39
+          }
+        },
+        {
+          "id": "mks-c4",
+          "gedung": "Cab. Makassar",
+          "idPelanggan": "321300554180",
+          "namaId": "Halim Wijaya",
+          "keterangan": "LISTRIK MESS",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 683310,
+          "allocations": {
+            "mks-raj": 50,
+            "mks-sab": 50
+          }
+        },
+        {
+          "id": "mks-c5",
+          "gedung": "Cab. Makassar",
+          "idPelanggan": "",
+          "namaId": "",
+          "keterangan": "KEAMANAN",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 500000,
+          "allocations": {
+            "mks-bcl": 100
+          }
+        },
+        {
+          "id": "mks-c6",
+          "gedung": "Cab. Makassar",
+          "idPelanggan": "",
+          "namaId": "",
+          "keterangan": "SAMPAH",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 250000,
+          "allocations": {
+            "mks-cia": 100
+          }
+        },
+        {
+          "id": "mks-c7",
+          "gedung": "Cab. Makassar",
+          "idPelanggan": "321300554153",
+          "namaId": "Halim Wijaya",
+          "keterangan": "LISTRIK MESS OWNER",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 150000,
+          "allocations": {
+            "mks-bln": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "sem-2026-semarang",
+      "tahun": 2026,
+      "periodeLabel": "Oktober s/d Desember 2026",
+      "evaluasiRentang": "sem2",
+      "area": "Semarang",
+      "alamat": "Cabang Semarang",
+      "metode": "omset",
+      "hanyaYangSewa": true,
+      "accApproved": true,
+      "accDate": "2026-10-29",
+      "memoNomor": "021/MU/KP-Semarang/007/06/2026",
+      "memoTanggal": "2026-10-29",
+      "memoDari": "Direksi",
+      "memoPenandatangan": "Naomi Christiana Kusmanto",
+      "memoKota": "Cimahi",
+      "notes": [
+        "Untuk Biaya Listrik dikarenakan nilai biaya setiap bulannya tidak tetap, maka kami melakukan pembagian berdasarkan persentase. Nilai rupiah yang dicantumkan hanya sebagai simulasi berdasarkan nilai rata-rata biaya yang sudah terjadi. Harap pembelian token listrik mengacu pada persentase yang sudah ditetapkan sesuai kebutuhan."
+      ],
+      "gedungAddresses": {
+        "Gedung Biru": "Jl. Lingkar Tanjung Mas A 12, RT. 05 RW. 04 Kelurahan Panggunglor Kecamatan Semarang Utara Kota Semarang",
+        "Gedung Putih": "Jl. Tambak Mas No. B 69 Semarang",
+        "Gedung Putih & Biru": "Jl. Tambak mas 12 A Tanah Mas Semarang (Sebelah Hotel J&L)",
+        "Mess Kalimas B 128": "Jl. Tambak Mas B 68 Tanah Mas Semarang (Sebelah Hotel J&L)",
+        "Mess Kalimas III No 149": "Jl. Perum Karen 2 Blok G No 7 Sokaraja Banyumas (MESS)"
+      },
+      "gedungCompanies": {
+        "Gedung Biru": [
+          "smg-dgu",
+          "smg-bln",
+          "smg-raj",
+          "smg-sab",
+          "smg-bcl",
+          "smg-kab"
+        ],
+        "Gedung Putih": [
+          "smg-dgu",
+          "smg-bln",
+          "smg-raj",
+          "smg-sab",
+          "smg-bcl"
+        ],
+        "Gedung Putih & Biru": [
+          "smg-dgu",
+          "smg-bln",
+          "smg-raj",
+          "smg-sab",
+          "smg-bcl"
+        ],
+        "Mess Kalimas B 128": [
+          "smg-bln",
+          "smg-mk"
+        ],
+        "Mess Kalimas III No 149": [
+          "smg-dgu"
+        ]
+      },
+      "updatedAt": "2026-10-29",
+      "companies": [
+        {
+          "id": "smg-dgu",
+          "kodePt": "DGU",
+          "namaPt": "PT. Dialogue Garmindo Utama",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 12,
+          "sewa": true
+        },
+        {
+          "id": "smg-bln",
+          "kodePt": "BLN",
+          "namaPt": "PT. Bahtera Laju Nusantara",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 14,
+          "sewa": true
+        },
+        {
+          "id": "smg-raj",
+          "kodePt": "RAJ",
+          "namaPt": "PT. Rabat Abadi Jaya",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 10,
+          "sewa": true
+        },
+        {
+          "id": "smg-sab",
+          "kodePt": "SAB",
+          "namaPt": "CV. Sinar Anak Bangsa",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 30,
+          "sewa": true
+        },
+        {
+          "id": "smg-bcl",
+          "kodePt": "BCL",
+          "namaPt": "CV. Bangun Citra Lestari",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 15,
+          "sewa": true
+        },
+        {
+          "id": "smg-mk",
+          "kodePt": "MK",
+          "namaPt": "CV. Muara Kasih",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 6,
+          "sewa": true
+        },
+        {
+          "id": "smg-kab",
+          "kodePt": "KAB",
+          "namaPt": "CV. Karya Anak Bangsa",
+          "omsetBulanan": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "karyawan": 12,
+          "sewa": true
+        }
+      ],
+      "costs": [
+        {
+          "id": "smg-c1",
+          "gedung": "Gedung Biru",
+          "idPelanggan": "04730652",
+          "namaId": "FX Sarsono",
+          "keterangan": "PDAM",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 741800,
+          "allocations": {
+            "smg-sab": 100
+          }
+        },
+        {
+          "id": "smg-c2",
+          "gedung": "Gedung Biru",
+          "idPelanggan": "0142406117107",
+          "namaId": "Gideon Stevanus Gule",
+          "keterangan": "Internet",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 291500,
+          "allocations": {
+            "smg-dgu": 100
+          }
+        },
+        {
+          "id": "smg-c3",
+          "gedung": "Gedung Biru",
+          "idPelanggan": "141406103260",
+          "namaId": "Tulux Sunarto",
+          "keterangan": "Internet",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 246600,
+          "allocations": {
+            "smg-bln": 100
+          }
+        },
+        {
+          "id": "smg-c4",
+          "gedung": "Gedung Biru",
+          "idPelanggan": "522012711834",
+          "namaId": "PT Citra Gema",
+          "keterangan": "Listrik (Token)",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 4200000,
+          "allocations": {
+            "smg-dgu": 1.19,
+            "smg-bln": 3.57,
+            "smg-raj": 5.95,
+            "smg-sab": 70.24,
+            "smg-bcl": 9.52,
+            "smg-kab": 9.53
+          }
+        },
+        {
+          "id": "smg-c5",
+          "gedung": "Gedung Putih",
+          "idPelanggan": "04730767",
+          "namaId": "Heryono",
+          "keterangan": "PDAM",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 147800,
+          "allocations": {
+            "smg-sab": 100
+          }
+        },
+        {
+          "id": "smg-c6",
+          "gedung": "Gedung Putih",
+          "idPelanggan": "142406110895",
+          "namaId": "Gino",
+          "keterangan": "Internet",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 225500,
+          "allocations": {
+            "smg-dgu": 100
+          }
+        },
+        {
+          "id": "smg-c7",
+          "gedung": "Gedung Putih",
+          "idPelanggan": "522013109025",
+          "namaId": "Wanti",
+          "keterangan": "Listrik (Token)",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 1000000,
+          "allocations": {
+            "smg-dgu": 5,
+            "smg-bln": 5,
+            "smg-raj": 5,
+            "smg-sab": 75,
+            "smg-bcl": 10
+          }
+        },
+        {
+          "id": "smg-c8",
+          "gedung": "Gedung Putih & Biru",
+          "idPelanggan": "",
+          "namaId": "",
+          "keterangan": "Keamanan & Kebersihan",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 100000,
+          "allocations": {
+            "smg-sab": 100
+          }
+        },
+        {
+          "id": "smg-c9",
+          "gedung": "Gedung Putih & Biru",
+          "idPelanggan": "",
+          "namaId": "",
+          "keterangan": "Air Minum",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 200000,
+          "allocations": {
+            "smg-dgu": 20,
+            "smg-bln": 20,
+            "smg-raj": 20,
+            "smg-sab": 20,
+            "smg-bcl": 20
+          }
+        },
+        {
+          "id": "smg-c10",
+          "gedung": "Gedung Putih & Biru",
+          "idPelanggan": "",
+          "namaId": "",
+          "keterangan": "Iuran Warga",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 500000,
+          "allocations": {
+            "smg-sab": 100
+          }
+        },
+        {
+          "id": "smg-c11",
+          "gedung": "Gedung Putih & Biru",
+          "idPelanggan": "",
+          "namaId": "",
+          "keterangan": "P5L",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 60000,
+          "allocations": {
+            "smg-bcl": 100
+          }
+        },
+        {
+          "id": "smg-c12",
+          "gedung": "Mess Kalimas B 128",
+          "idPelanggan": "04690232",
+          "namaId": "Paul Aryanto",
+          "keterangan": "PDAM",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 109800,
+          "allocations": {
+            "smg-bln": 100
+          }
+        },
+        {
+          "id": "smg-c13",
+          "gedung": "Mess Kalimas B 128",
+          "idPelanggan": "0242510840",
+          "namaId": "Paul Aryanto",
+          "keterangan": "Internet",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 45457,
+          "allocations": {
+            "smg-bln": 100
+          }
+        },
+        {
+          "id": "smg-c14",
+          "gedung": "Mess Kalimas B 128",
+          "idPelanggan": "522011871044",
+          "namaId": "Paul Gardjito",
+          "keterangan": "Listrik",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 146525,
+          "allocations": {
+            "smg-bln": 100
+          }
+        },
+        {
+          "id": "smg-c15",
+          "gedung": "Mess Kalimas B 128",
+          "idPelanggan": "",
+          "namaId": "",
+          "keterangan": "Keamanan & Kebersihan",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 71000,
+          "allocations": {
+            "smg-mk": 100
+          }
+        },
+        {
+          "id": "smg-c16",
+          "gedung": "Mess Kalimas III No 149",
+          "idPelanggan": "04690276",
+          "namaId": "Soewito",
+          "keterangan": "PDAM",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 162300,
+          "allocations": {
+            "smg-dgu": 100
+          }
+        },
+        {
+          "id": "smg-c17",
+          "gedung": "Mess Kalimas III No 149",
+          "idPelanggan": "522010929129",
+          "namaId": "Suwito",
+          "keterangan": "Listrik",
+          "tipeBayar": "Sesuai Pemakaian",
+          "jumlahBayar": 280016,
+          "allocations": {
+            "smg-dgu": 100
+          }
+        },
+        {
+          "id": "smg-c18",
+          "gedung": "Mess Kalimas III No 149",
+          "idPelanggan": "",
+          "namaId": "",
+          "keterangan": "Keamanan & Kebersihan",
+          "tipeBayar": "Flat",
+          "jumlahBayar": 71000,
+          "allocations": {
+            "smg-dgu": 100
+          }
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "kotaPenandatangan": "Cimahi",
+    "namaPenandatangan": "Hendra Mahmud",
+    "dashboardWelcomeMessage": "Selamat datang di FIS Enterprise. Gunakan menu di atas untuk bekerja atau pantau rangkuman data yang sudah terinput di bawah.",
+    "memoCounters": {
+      "Pluit MK": 21,
+      "Makassar": 2,
+      "Batam": 15,
+      "Palembang": 2,
+      "Surabaya": 53,
+      "Bali": 2,
+      "Mess 24": 33,
+      "Lampung": 0,
+      "Kedungreja": 0
+    }
+  },
+  "collection": {
+    "companies": [
+      {
+        "id": "cc-dgu",
+        "kode": "DGU",
+        "nama": "PT. Dialogue Garmindo Utama",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "distributor-online",
+            "source": "main"
+          },
+          {
+            "category": "distributor",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-dgu-14",
+              "tgl": "2026-11-14",
+              "target": 2850000000,
+              "realisasi": 803130000
+            },
+            {
+              "id": "col-dgu-26",
+              "tgl": "2026-11-26",
+              "target": 2850000000,
+              "realisasi": 1619085000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-bcl",
+        "kode": "BCL",
+        "nama": "CV. Bangun Citra Lestari",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "distributor-online",
+            "source": "main"
+          },
+          {
+            "category": "distributor",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-bcl-14",
+              "tgl": "2026-11-14",
+              "target": 2400000000,
+              "realisasi": 847920000
+            },
+            {
+              "id": "col-bcl-26",
+              "tgl": "2026-11-26",
+              "target": 2400000000,
+              "realisasi": 1625520000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-raj",
+        "kode": "RAJ",
+        "nama": "PT. Rabat Abadi Jaya",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "distributor-online",
+            "source": "main"
+          },
+          {
+            "category": "distributor",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-raj-14",
+              "tgl": "2026-11-14",
+              "target": 2100000000,
+              "realisasi": 609840000
+            },
+            {
+              "id": "col-raj-26",
+              "tgl": "2026-11-26",
+              "target": 2100000000,
+              "realisasi": 1398390000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-prs",
+        "kode": "PRS",
+        "nama": "PT. Putera Raja Sejahtera",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "distributor-online",
+            "source": "main"
+          },
+          {
+            "category": "distributor",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-prs-14",
+              "tgl": "2026-11-14",
+              "target": 1950000000,
+              "realisasi": 471510000
+            },
+            {
+              "id": "col-prs-26",
+              "tgl": "2026-11-26",
+              "target": 1950000000,
+              "realisasi": 1256190000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-pka",
+        "kode": "PKA",
+        "nama": "PT. PKA Nusantara",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "distributor-online",
+            "source": "main"
+          },
+          {
+            "category": "distributor",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-pka-14",
+              "tgl": "2026-11-14",
+              "target": 1500000000,
+              "realisasi": 270300000
+            },
+            {
+              "id": "col-pka-26",
+              "tgl": "2026-11-26",
+              "target": 1500000000,
+              "realisasi": 635550000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-dpp",
+        "kode": "DPP",
+        "nama": "CV. Dialogue Putra Prima",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "distributor-online",
+            "source": "main"
+          },
+          {
+            "category": "distributor",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-dpp-14",
+              "tgl": "2026-11-14",
+              "target": 1650000000,
+              "realisasi": 320760000
+            },
+            {
+              "id": "col-dpp-26",
+              "tgl": "2026-11-26",
+              "target": 1650000000,
+              "realisasi": 874005000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-mk",
+        "kode": "MK",
+        "nama": "CV. Muara Kasih",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "distributor-online",
+            "source": "main"
+          },
+          {
+            "category": "distributor",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-mk-14",
+              "tgl": "2026-11-14",
+              "target": 1200000000,
+              "realisasi": 276240000
+            },
+            {
+              "id": "col-mk-26",
+              "tgl": "2026-11-26",
+              "target": 1200000000,
+              "realisasi": 607680000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-sab",
+        "kode": "SAB",
+        "nama": "CV. Sinar Anak Bangsa",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "distributor-online",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-sab-14",
+              "tgl": "2026-11-14",
+              "target": 1800000000,
+              "realisasi": 1263060000
+            },
+            {
+              "id": "col-sab-26",
+              "tgl": "2026-11-26",
+              "target": 1800000000,
+              "realisasi": 1618920000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-kab",
+        "kode": "KAB",
+        "nama": "CV. Karya Anak Bangsa",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "distributor-online",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-kab-14",
+              "tgl": "2026-11-14",
+              "target": 1750000000,
+              "realisasi": 1186850000
+            },
+            {
+              "id": "col-kab-26",
+              "tgl": "2026-11-26",
+              "target": 1750000000,
+              "realisasi": 1458450000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-bln",
+        "kode": "BLN",
+        "nama": "PT. Bahtera Laju Nusantara",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "pabrikan",
+            "source": "main"
+          },
+          {
+            "category": "distributor",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-bln-14",
+              "tgl": "2026-11-14",
+              "target": 1900000000,
+              "realisasi": 588430000
+            },
+            {
+              "id": "col-bln-26",
+              "tgl": "2026-11-26",
+              "target": 1900000000,
+              "realisasi": 1178570000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-dsg",
+        "kode": "DSG",
+        "nama": "PT. DSG Tekstil",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "pabrikan",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-dsg-14",
+              "tgl": "2026-11-14",
+              "target": 1350000000,
+              "realisasi": 426600000
+            },
+            {
+              "id": "col-dsg-26",
+              "tgl": "2026-11-26",
+              "target": 1350000000,
+              "realisasi": 655695000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-trn",
+        "kode": "TRN",
+        "nama": "PT. Tirai Pelangi Nusantara",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "pabrikan",
+            "source": "main"
+          },
+          {
+            "category": "distributor",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-trn-14",
+              "tgl": "2026-11-14",
+              "target": 1450000000,
+              "realisasi": 329150000
+            },
+            {
+              "id": "col-trn-26",
+              "tgl": "2026-11-26",
+              "target": 1450000000,
+              "realisasi": 639450000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-kkn",
+        "kode": "KKN",
+        "nama": "CV. Karya Kreasi Nusantara",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "pabrikan",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "kkn-07",
+              "tgl": "2026-11-07",
+              "target": 2522658749,
+              "realisasi": 1173782101
+            },
+            {
+              "id": "kkn-10",
+              "tgl": "2026-11-10",
+              "target": 2522658749,
+              "realisasi": 1721824312
+            },
+            {
+              "id": "kkn-12",
+              "tgl": "2026-11-12",
+              "target": 2522658749,
+              "realisasi": 2204596672
+            },
+            {
+              "id": "kkn-14",
+              "tgl": "2026-11-14",
+              "target": 2522658749,
+              "realisasi": 2342992713
+            },
+            {
+              "id": "kkn-17",
+              "tgl": "2026-11-17",
+              "target": 2522658749,
+              "realisasi": 2843096985
+            },
+            {
+              "id": "kkn-19",
+              "tgl": "2026-11-19",
+              "target": 2522658749,
+              "realisasi": 3165227154
+            },
+            {
+              "id": "kkn-21",
+              "tgl": "2026-11-21",
+              "target": 2522658749,
+              "realisasi": 3165227154
+            },
+            {
+              "id": "kkn-24",
+              "tgl": "2026-11-24",
+              "target": 2522658749,
+              "realisasi": 3763858485
+            },
+            {
+              "id": "kkn-26",
+              "tgl": "2026-11-26",
+              "target": 2522658749,
+              "realisasi": 4108004494
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-hut",
+        "kode": "HUT",
+        "nama": "PT. Harmoni Utama Tekstil",
+        "hasDualSegment": true,
+        "categories": [
+          {
+            "category": "pabrikan",
+            "source": "main"
+          },
+          {
+            "category": "distributor",
+            "source": "ds",
+            "displayCode": "DS-HUT"
+          }
+        ],
+        "entriesByMonth": {},
+        "dsEntriesByMonth": {
+          "2026-11": [
+            {
+              "id": "hut-ds-07",
+              "tgl": "2026-11-07",
+              "target": 718605366,
+              "realisasi": 105918545
+            },
+            {
+              "id": "hut-ds-10",
+              "tgl": "2026-11-10",
+              "target": 718605366,
+              "realisasi": 118097495
+            },
+            {
+              "id": "hut-ds-12",
+              "tgl": "2026-11-12",
+              "target": 718605366,
+              "realisasi": 123345495
+            },
+            {
+              "id": "hut-ds-14",
+              "tgl": "2026-11-14",
+              "target": 718605366,
+              "realisasi": 169469938
+            },
+            {
+              "id": "hut-ds-17",
+              "tgl": "2026-11-17",
+              "target": 718605366,
+              "realisasi": 196188266
+            },
+            {
+              "id": "hut-ds-19",
+              "tgl": "2026-11-19",
+              "target": 718605366,
+              "realisasi": 208857452
+            },
+            {
+              "id": "hut-ds-24",
+              "tgl": "2026-11-24",
+              "target": 718605366,
+              "realisasi": 310704160
+            },
+            {
+              "id": "hut-ds-26",
+              "tgl": "2026-11-26",
+              "target": 718605366,
+              "realisasi": 357692187
+            }
+          ]
+        },
+        "distEntriesByMonth": {
+          "2026-11": [
+            {
+              "id": "hut-dist-07",
+              "tgl": "2026-11-07",
+              "target": 875616588,
+              "realisasi": 80925362
+            },
+            {
+              "id": "hut-dist-10",
+              "tgl": "2026-11-10",
+              "target": 875616588,
+              "realisasi": 80925362
+            },
+            {
+              "id": "hut-dist-12",
+              "tgl": "2026-11-12",
+              "target": 875616588,
+              "realisasi": 226421793
+            },
+            {
+              "id": "hut-dist-14",
+              "tgl": "2026-11-14",
+              "target": 875616588,
+              "realisasi": 335435230
+            },
+            {
+              "id": "hut-dist-17",
+              "tgl": "2026-11-17",
+              "target": 875616588,
+              "realisasi": 445741187
+            },
+            {
+              "id": "hut-dist-19",
+              "tgl": "2026-11-19",
+              "target": 875616588,
+              "realisasi": 587737752
+            },
+            {
+              "id": "hut-dist-24",
+              "tgl": "2026-11-24",
+              "target": 875616588,
+              "realisasi": 691198169
+            },
+            {
+              "id": "hut-dist-26",
+              "tgl": "2026-11-26",
+              "target": 875616588,
+              "realisasi": 691198169
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-tpn",
+        "kode": "TPN",
+        "nama": "PT. Tri Putra Nusantara",
+        "hasDualSegment": true,
+        "categories": [
+          {
+            "category": "pabrikan",
+            "source": "main"
+          },
+          {
+            "category": "distributor",
+            "source": "ds",
+            "displayCode": "DS-TPN"
+          }
+        ],
+        "entriesByMonth": {},
+        "dsEntriesByMonth": {
+          "2026-11": [
+            {
+              "id": "tpn-ds-14",
+              "tgl": "2026-11-14",
+              "target": 650000000,
+              "realisasi": 273000000
+            },
+            {
+              "id": "tpn-ds-26",
+              "tgl": "2026-11-26",
+              "target": 650000000,
+              "realisasi": 428935000
+            }
+          ]
+        },
+        "distEntriesByMonth": {
+          "2026-11": [
+            {
+              "id": "tpn-dist-14",
+              "tgl": "2026-11-14",
+              "target": 850000000,
+              "realisasi": 424235000
+            },
+            {
+              "id": "tpn-dist-26",
+              "tgl": "2026-11-26",
+              "target": 850000000,
+              "realisasi": 421090000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-ima",
+        "kode": "IMA",
+        "nama": "CV. Immanuel Knitting",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "pabrikan",
+            "source": "main"
+          },
+          {
+            "category": "distributor",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-ima-14",
+              "tgl": "2026-11-14",
+              "target": 1100000000,
+              "realisasi": 193490000
+            },
+            {
+              "id": "col-ima-26",
+              "tgl": "2026-11-26",
+              "target": 1100000000,
+              "realisasi": 452760000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-wkm",
+        "kode": "WKM",
+        "nama": "PT. Wahana Kasih Mulia",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "pabrikan",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-wkm-14",
+              "tgl": "2026-11-14",
+              "target": 980000000,
+              "realisasi": 408268000
+            },
+            {
+              "id": "col-wkm-26",
+              "tgl": "2026-11-26",
+              "target": 980000000,
+              "realisasi": 539980000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-pkn",
+        "kode": "PKN",
+        "nama": "PT. Prima Karya Nusantara",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "pabrikan",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-pkn-14",
+              "tgl": "2026-11-14",
+              "target": 1150000000,
+              "realisasi": 449650000
+            },
+            {
+              "id": "col-pkn-26",
+              "tgl": "2026-11-26",
+              "target": 1150000000,
+              "realisasi": 706675000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-skb",
+        "kode": "SKB",
+        "nama": "PT. Sinar Karya Bersama",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "pabrikan",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-skb-14",
+              "tgl": "2026-11-14",
+              "target": 1050000000,
+              "realisasi": 2205000
+            },
+            {
+              "id": "col-skb-26",
+              "tgl": "2026-11-26",
+              "target": 1050000000,
+              "realisasi": 1044750000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-cia",
+        "kode": "CIA",
+        "nama": "CV. Creative Indo Apparel",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "pabrikan",
+            "source": "main"
+          },
+          {
+            "category": "distributor",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-cia-14",
+              "tgl": "2026-11-14",
+              "target": 1280000000,
+              "realisasi": 375296000
+            },
+            {
+              "id": "col-cia-26",
+              "tgl": "2026-11-26",
+              "target": 1280000000,
+              "realisasi": 941056000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-ajg",
+        "kode": "AJG",
+        "nama": "PT. Anugerah Jaya Garment",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "pabrikan",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-ajg-14",
+              "tgl": "2026-11-14",
+              "target": 960000000,
+              "realisasi": 417504000
+            },
+            {
+              "id": "col-ajg-26",
+              "tgl": "2026-11-26",
+              "target": 960000000,
+              "realisasi": 679104000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-aag",
+        "kode": "AAG",
+        "nama": "PT. Abadi Apparel Group",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "pabrikan",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-aag-14",
+              "tgl": "2026-11-14",
+              "target": 890000000,
+              "realisasi": 194821000
+            },
+            {
+              "id": "col-aag-26",
+              "tgl": "2026-11-26",
+              "target": 890000000,
+              "realisasi": 314704000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-kgh",
+        "kode": "KGH",
+        "nama": "CV. Karya Generasi Hebat",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "pabrikan",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-kgh-14",
+              "tgl": "2026-11-14",
+              "target": 1240000000,
+              "realisasi": 625084000
+            },
+            {
+              "id": "col-kgh-26",
+              "tgl": "2026-11-26",
+              "target": 1240000000,
+              "realisasi": 1502384000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-jkm",
+        "kode": "JKM",
+        "nama": "PT. Jaya Karya Mandiri",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "pabrikan",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-jkm-14",
+              "tgl": "2026-11-14",
+              "target": 920000000,
+              "realisasi": 287408000
+            },
+            {
+              "id": "col-jkm-26",
+              "tgl": "2026-11-26",
+              "target": 920000000,
+              "realisasi": 416116000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-dsr",
+        "kode": "DSR",
+        "nama": "PT. Dialogue Sandang Raya",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "pabrikan",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-dsr-14",
+              "tgl": "2026-11-14",
+              "target": 1100000000,
+              "realisasi": 104720000
+            },
+            {
+              "id": "col-dsr-26",
+              "tgl": "2026-11-26",
+              "target": 1100000000,
+              "realisasi": 751080000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-jab",
+        "kode": "JAB",
+        "nama": "PT. Jasa Amanah Bersama",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "jasa",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-jab-14",
+              "tgl": "2026-11-14",
+              "target": 620000000,
+              "realisasi": 138880000
+            },
+            {
+              "id": "col-jab-26",
+              "tgl": "2026-11-26",
+              "target": 620000000,
+              "realisasi": 244714000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-jkn",
+        "kode": "JKN",
+        "nama": "CV. Jasa Karya Nusantara",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "jasa",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-jkn-14",
+              "tgl": "2026-11-14",
+              "target": 540000000,
+              "realisasi": 106920000
+            },
+            {
+              "id": "col-jkn-26",
+              "tgl": "2026-11-26",
+              "target": 540000000,
+              "realisasi": 195318000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-jkt",
+        "kode": "JKT",
+        "nama": "PT. Jasa Karya Terpadu",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "jasa",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-jkt-14",
+              "tgl": "2026-11-14",
+              "target": 480000000,
+              "realisasi": 72960000
+            },
+            {
+              "id": "col-jkt-26",
+              "tgl": "2026-11-26",
+              "target": 480000000,
+              "realisasi": 116112000
+            }
+          ]
+        }
+      },
+      {
+        "id": "cc-jhb",
+        "kode": "JHB",
+        "nama": "CV. Jasa Harapan Baru",
+        "hasDualSegment": false,
+        "categories": [
+          {
+            "category": "jasa",
+            "source": "main"
+          }
+        ],
+        "entriesByMonth": {
+          "2026-11": [
+            {
+              "id": "col-jhb-14",
+              "tgl": "2026-11-14",
+              "target": 510000000,
+              "realisasi": 145860000
+            },
+            {
+              "id": "col-jhb-26",
+              "tgl": "2026-11-26",
+              "target": 510000000,
+              "realisasi": 246840000
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

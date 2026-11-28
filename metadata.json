@@ -1,0 +1,6 @@
+{
+  "name": "Retribusi & Pembebanan Utilitas",
+  "description": "Aplikasi input nota retribusi utilitas, pembebanan biaya antar perusahaan, pembuatan memo tagihan, cetak kwitansi, dan pembaruan master semester berbasis omset, karyawan, dan sewa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

@@ -1,0 +1,150 @@
+{
+  "adminClaimed": true,
+  "users": [
+    {
+      "id": "usr-admin-1795873014126",
+      "username": "admin",
+      "nik": "",
+      "nama": "Administrator FIS",
+      "jabatan": "Admin Sistem",
+      "role": "admin",
+      "active": true,
+      "passwordSalt": "0d92e0ca4dff601bb532eed660afd302",
+      "passwordHash": "b6435c355db7f700d3b561d70eca97e7b99abdc3f9fe3246216532187399af7b588e08ffc47c482254873c04f72b16b2aa92f35e405b6f52da9996c24683adba",
+      "createdAt": "2026-11-28T13:36:54.033Z",
+      "updatedAt": "2026-11-28T13:36:54.033Z"
+    },
+    {
+      "id": "usr-susy",
+      "username": "susy.ferawaty",
+      "nik": "",
+      "nama": "Susy Ferawaty",
+      "jabatan": "Manager Finance Support",
+      "role": "manager",
+      "active": true,
+      "createdAt": "2026-11-28T13:35:30.416Z",
+      "updatedAt": "2026-11-28T13:35:30.416Z"
+    },
+    {
+      "id": "usr-meri",
+      "username": "meri.kristina",
+      "nik": "150518001",
+      "nama": "Meri Kristina. S",
+      "jabatan": "Spv Finance Support",
+      "role": "spv",
+      "active": true,
+      "createdAt": "2026-11-28T13:35:30.416Z",
+      "updatedAt": "2026-11-28T13:35:30.416Z"
+    },
+    {
+      "id": "usr-rosmailina",
+      "username": "rosmailina",
+      "nik": "200907001",
+      "nama": "Rosmailina",
+      "jabatan": "Spv Finance Support",
+      "role": "spv",
+      "active": true,
+      "createdAt": "2026-11-28T13:35:30.416Z",
+      "updatedAt": "2026-11-28T13:35:30.416Z"
+    },
+    {
+      "id": "usr-intan",
+      "username": "intan.novi",
+      "nik": "230101048",
+      "nama": "Intan Novi",
+      "jabatan": "Spv Finance Support",
+      "role": "spv",
+      "active": true,
+      "createdAt": "2026-11-28T13:35:30.416Z",
+      "updatedAt": "2026-11-28T13:35:30.416Z"
+    },
+    {
+      "id": "usr-priscilla",
+      "username": "priscilla",
+      "nik": "160512001",
+      "nama": "Priscilla",
+      "jabatan": "Staff Finance Support",
+      "role": "staff",
+      "active": true,
+      "createdAt": "2026-11-28T13:35:30.416Z",
+      "updatedAt": "2026-11-28T13:35:30.416Z"
+    },
+    {
+      "id": "usr-andre",
+      "username": "andre.ariyanto",
+      "nik": "240301004",
+      "nama": "Andre Ariyanto",
+      "jabatan": "Staff Finance Support",
+      "role": "staff",
+      "active": true,
+      "createdAt": "2026-11-28T13:35:30.416Z",
+      "updatedAt": "2026-11-28T13:35:30.416Z"
+    },
+    {
+      "id": "usr-alma",
+      "username": "alma.ashilah",
+      "nik": "250623117",
+      "nama": "Alma Ashilah K",
+      "jabatan": "Staff Finance Support",
+      "role": "staff",
+      "active": true,
+      "createdAt": "2026-11-28T13:35:30.416Z",
+      "updatedAt": "2026-11-28T13:35:30.416Z"
+    },
+    {
+      "id": "usr-poppy",
+      "username": "poppy.nabylla",
+      "nik": "260901014",
+      "nama": "Poppy Nabylla Zannati",
+      "jabatan": "Staff Finance Support",
+      "role": "staff",
+      "active": true,
+      "createdAt": "2026-11-28T13:35:30.416Z",
+      "updatedAt": "2026-11-28T13:35:30.416Z"
+    },
+    {
+      "id": "usr-hilmy",
+      "username": "muhammad.hilmy",
+      "nik": "251105024",
+      "nama": "Muhammad Hilmy Gilar S",
+      "jabatan": "Staff Finance Support",
+      "role": "staff",
+      "active": true,
+      "createdAt": "2026-11-28T13:35:30.416Z",
+      "updatedAt": "2026-11-28T13:35:30.416Z"
+    },
+    {
+      "id": "usr-fina",
+      "username": "fina.nuraghnia",
+      "nik": "260107602",
+      "nama": "Fina Nuraghnia",
+      "jabatan": "Staff Finance Support",
+      "role": "staff",
+      "active": true,
+      "createdAt": "2026-11-28T13:35:30.416Z",
+      "updatedAt": "2026-11-28T13:35:30.416Z"
+    },
+    {
+      "id": "usr-rian",
+      "username": "rian.sofyan",
+      "nik": "260511036",
+      "nama": "Rian K Mohamad Sofyan",
+      "jabatan": "Staff Finance Support",
+      "role": "staff",
+      "active": true,
+      "createdAt": "2026-11-28T13:35:30.416Z",
+      "updatedAt": "2026-11-28T13:35:30.416Z"
+    },
+    {
+      "id": "usr-erika",
+      "username": "erika.sukma",
+      "nik": "260907002",
+      "nama": "Erika Sukma Andara",
+      "jabatan": "Staff Finance Support",
+      "role": "staff",
+      "active": true,
+      "createdAt": "2026-11-28T13:35:30.416Z",
+      "updatedAt": "2026-11-28T13:35:30.416Z"
+    }
+  ]
+}
