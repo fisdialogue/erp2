@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: fis-erp2
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev --legacy-peer-deps && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NPM_CONFIG_PRODUCTION
+        value: "false"
+      - key: SESSION_SECRET
+        generateValue: true
